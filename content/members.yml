@@ -143,6 +143,14 @@
       photo: ehsan-chowdhury.jpg
 - group: M.Sc. Students
   people:
+    - name: Nadine Tamish
+      role: M.Sc. student
+      since: 2027
+      bio:
+        - "Nadine joins the lab as an M.Sc. student in January 2027."
+      history:
+        - "2027–  M.Sc., Earth and Space Science, York University"
+      photo: nadine-tamish.jpg
     - name: Youssef Beshir
       role: M.Sc. student
       since: 2026
