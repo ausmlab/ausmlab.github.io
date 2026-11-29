@@ -164,12 +164,13 @@
       photo: youssef-beshir.jpg
     - name: Merna Tamer Youssef
       role: M.Sc. student
-      since: 2026
+      since: 2027
       bio:
-        - "Merna joined the lab as an M.Sc. student in September 2026, moving from the University of Manitoba. She works on diffusion models for space imagery."
+        - "Merna joins the lab as an M.Sc. student in January 2027, moving from the University of Manitoba. She works on diffusion models for space imagery."
       history:
-        - "2026–  M.Sc., Earth and Space Science, York University"
+        - "2027–  M.Sc., Earth and Space Science, York University"
         - "Graduate studies, University of Manitoba"
+      photo: merna-tamer-youssef.jpg
       interests: Diffusion models for space situational awareness
       projects:
         - "Diffusion models for space imagery"
