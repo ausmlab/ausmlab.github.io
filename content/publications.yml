@@ -17,9 +17,21 @@
 papers:
   - year: 2026
     type: Conference
-    authors: Yoo, S., Sohn, G.
-    title: "YUPU: An Airborne LiDAR Point Cloud Upsampling Benchmark"
-    venue: European Conference on Computer Vision (ECCV) Workshops, 2026
+    authors: Suthakar, V., Lee, R., Sohn, G.
+    title: Spectral Enhancement and Multi-Frame Super-Resolution for Tiny Resident Space Object Detection in Star Tracker Imagery
+    venue: 46th COSPAR Scientific Assembly, 2026
+
+  - year: 2026
+    type: Conference
+    authors: Akkeh, J., Mohammadi, A., Park, P. Y., Sohn, G.
+    title: A Policy-Support Level of Service for Mixed Robot-Pedestrian Environments
+    venue: Preprints of the 23rd IFAC World Congress, Busan, Republic of Korea, 2026
+
+  - year: 2026
+    type: Conference
+    authors: Yoo, S., Sheikholeslami, M. M., Kim, K. S., Sohn, G.
+    title: "YUPU: A Benchmark and Multimodal Diffusion Model for ALS Point Cloud Upsampling"
+    venue: European Conference on Computer Vision (ECCV) Workshops (TerraBytes II), 2026
     featured: true
     short: YUPU
     image: dataset-yutosemantic.jpg
@@ -140,11 +152,11 @@ papers:
     venue: Advances in Space Research, 76(8), 4387–4400
     link: https://doi.org/10.1016/j.asr.2025.08.006
 
-  - year: 2025
+  - year: 2026
     type: Journal
     authors: Yang, S., Usman, M., Hassan, A., Sohn, G., Faloutsos, P., Haworth, B.
     title: Digital Twin-based Evaluation of Tactical Interventions for High-density Pedestrian Environments
-    venue: Geo-spatial Information Science, 1–19
+    venue: Geo-spatial Information Science, 29(4), 2868–2886
     link: https://doi.org/10.1080/10095020.2025.2600195
 
   - year: 2025
